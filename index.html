@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2D Aim Training</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Game-like font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- HUD -->
+      <header class="hud">
+        <h1 class="title">2D Aim Training</h1>
+
+        <div class="hud-info">
+          <div class="hud-item">High Score: <span class="high-score">0</span></div>
+        </div>
+
+        <div class="hud-controls">
+          <div class="difficulty-control">
+            <label for="difficulty">Difficulty:</label>
+            <select class="difficulty">
+              <option value="easy">Easy</option>
+              <option value="medium" selected>Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <button class="reset-btn">Reset Game</button>
+        </div>
+      </header>
+
+      <!-- Game Area -->
+      <main class="game-area">
+        <div class="timer-overlay timer-value">60</div>
+        <div class="score-overlay">
+          <span class="score-label">Score:</span>
+          <span class="score-value">0</span>
+        </div>
+        <canvas class="gameCanvas"></canvas>
+      </main>
+    </div>
+
+    <!-- Start Modal -->
+    <div class="start-modal">
+      <div class="start-modal-content">
+        <h2>Select Difficulty</h2>
+        <div class="diff-options">
+          <button class="diff-option" data-value="easy">Easy</button>
+          <button class="diff-option selected" data-value="medium">Medium</button>
+          <button class="diff-option" data-value="hard">Hard</button>
+        </div>
+        <button class="start-btn">Start Game</button>
+      </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div class="gameover-modal">
+      <div class="gameover-modal-content">
+        <h2>Game Over</h2>
+        <p class="newHighScore highlight">New High Score!</p>
+        <p class="finalScore">Score: 0</p>
+        <p class="accuracy">Accuracy: 0%</p>
+        <button class="restart-btn">Restart</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
